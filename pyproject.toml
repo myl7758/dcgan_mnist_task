@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dcgan-mnist-assignment"
+version = "1.0.0"
+description = "PyTorch DCGAN on MNIST with FID evaluation"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "torchmetrics[image]>=1.4",
+  "torch-fidelity>=0.3.0",
+  "numpy>=1.23",
+  "tqdm>=4.66",
+  "matplotlib>=3.8",
+  "pillow>=10",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

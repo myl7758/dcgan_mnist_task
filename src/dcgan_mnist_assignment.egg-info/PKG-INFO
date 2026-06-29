@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: dcgan-mnist-assignment
+Version: 1.0.0
+Summary: PyTorch DCGAN on MNIST with FID evaluation
+Requires-Python: >=3.10
+Requires-Dist: torch>=2.2
+Requires-Dist: torchvision>=0.17
+Requires-Dist: torchmetrics[image]>=1.4
+Requires-Dist: torch-fidelity>=0.3.0
+Requires-Dist: numpy>=1.23
+Requires-Dist: tqdm>=4.66
+Requires-Dist: matplotlib>=3.8
+Requires-Dist: pillow>=10

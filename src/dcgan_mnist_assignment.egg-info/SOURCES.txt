@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/dcgan_mnist/__init__.py
+src/dcgan_mnist/fid.py
+src/dcgan_mnist/generate.py
+src/dcgan_mnist/models.py
+src/dcgan_mnist/train.py
+src/dcgan_mnist/utils.py
+src/dcgan_mnist_assignment.egg-info/PKG-INFO
+src/dcgan_mnist_assignment.egg-info/SOURCES.txt
+src/dcgan_mnist_assignment.egg-info/dependency_links.txt
+src/dcgan_mnist_assignment.egg-info/requires.txt
+src/dcgan_mnist_assignment.egg-info/top_level.txt

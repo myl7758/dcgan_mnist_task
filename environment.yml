@@ -1,0 +1,17 @@
+name: dcgan-mnist
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pillow
+  - tqdm
+  - matplotlib
+  - pytorch
+  - torchvision
+  - pip:
+      - torchmetrics[image]>=1.4
+      - torch-fidelity>=0.3.0
